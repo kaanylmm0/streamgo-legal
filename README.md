@@ -4,6 +4,7 @@ Static GitHub Pages site with the legal documents for StreamGo IPTV Player on Ap
 
 - [Privacy Policy](https://kaanylmm0.github.io/streamgo-legal/privacy-policy-tvos.html)
 - [Terms of Use](https://kaanylmm0.github.io/streamgo-legal/terms-of-use.html)
+- [Support](https://kaanylmm0.github.io/streamgo-legal/support.html)
 - [Site root](https://kaanylmm0.github.io/streamgo-legal/)
 
 Support: studiolabss0@gmail.com
